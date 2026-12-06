@@ -1,0 +1,2 @@
+# Venkata_Badrinadh_Miriyala_AI_For_Business_Portfolio
+A portfolio of seven hands-on projects from Applied AI Solutions for Business and Technology. Topics include machine learning fundamentals, classification, support vector machines, decision trees, dimensionality reduction, neural networks, and natural language processing. Projects cover data preprocessing, model tuning, evaluation, visualization
